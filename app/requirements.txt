@@ -3,5 +3,5 @@
 # and the pipeline's Trivy scan fails the build if a pinned version gets a
 # HIGH or CRITICAL vulnerability.
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 prometheus-client==0.26.0
